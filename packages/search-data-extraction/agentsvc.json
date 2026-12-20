@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "agentsvc.io",
+  "packageName": "@toolsdk-remote/agentsvc",
+  "description": "Official agentsvc.io remote MCP server: 140+ pay-per-call tools for AI agents, including web search, web scraping to markdown, news search, email verification, crypto token security checks, OCR, PDF and table extraction, translation, geocoding, company and brand data. Search the catalog with find_service and run free sample calls without sign-in; paid calls cost from 0.002 USDC and are settled per call over x402 (USDC on Base, Solana, Polygon or Arbitrum). Failed calls are not charged. Prepaid credits with OAuth are available at https://agentsvc.io/mcp/credit.",
+  "readme": "https://github.com/agentsvc/agentsvc#readme",
+  "url": "https://agentsvc.io",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "agentsvc.io",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentsvc.io/mcp"
+    }
+  ]
+}
